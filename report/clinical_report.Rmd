@@ -1,0 +1,50 @@
+---
+title: "clinical_report"
+output: html_document
+---
+---
+title: "Oncology Clinical Trial Analysis Report"
+author: "Jiayi Guo"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+# Introduction
+
+This report demonstrates a simulated oncology clinical trial analysis workflow in R using ADaM-like datasets.
+
+The analyses include:
+
+- Overall survival analysis
+- Tumor response analysis
+- Safety summary
+- Oncology visualizations
+
+## Baseline Characteristics
+```{r}
+library(readr)
+
+baseline_table <- read_csv(
+  "../output/tables/baseline_table.csv"
+)
+
+baseline_table
+```
+
+## KM Plot
+```{r}
+knitr::include_graphics(
+  "../output/figures/km_os_plot.png"
+)
+```
+
+## Waterfall Plot
+```{r}
+knitr::include_graphics(
+  "../output/figures/waterfall_plot.png"
+)
+```
+
+
+
+

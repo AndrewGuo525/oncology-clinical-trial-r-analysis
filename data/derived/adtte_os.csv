@@ -1,0 +1,201 @@
+usubjid,trt,age,sex,ecog,cancer_stage,ittfl,saffl,aval,cnsr,param
+SUBJ001,Control,72,Female,2,III,Y,Y,3.5,1,Overall Survival
+SUBJ002,Control,58,Male,1,IV,Y,Y,13.4,1,Overall Survival
+SUBJ003,Control,60,Female,0,IV,Y,Y,6.2,0,Overall Survival
+SUBJ004,Treatment A,53,Male,0,IV,Y,Y,16.7,0,Overall Survival
+SUBJ005,Control,70,Male,1,IV,Y,Y,5.1,0,Overall Survival
+SUBJ006,Control,66,Female,2,III,Y,Y,5.7,0,Overall Survival
+SUBJ007,Control,49,Male,1,III,Y,Y,2.3,0,Overall Survival
+SUBJ008,Treatment A,74,Female,2,IV,Y,Y,3.2,0,Overall Survival
+SUBJ009,Treatment A,53,Female,1,IV,Y,Y,107.4,0,Overall Survival
+SUBJ010,Treatment A,54,Male,0,IV,Y,Y,7.7,1,Overall Survival
+SUBJ011,Control,50,Female,1,IV,Y,Y,1.1,0,Overall Survival
+SUBJ012,Control,52,Male,0,III,Y,Y,17.9,1,Overall Survival
+SUBJ013,Treatment A,59,Female,2,IV,Y,Y,1.8,0,Overall Survival
+SUBJ014,Treatment A,66,Female,0,IV,Y,Y,129.3,1,Overall Survival
+SUBJ015,Treatment A,56,Female,2,IV,Y,Y,19.3,0,Overall Survival
+SUBJ016,Treatment A,60,Female,0,IV,Y,Y,71.4,0,Overall Survival
+SUBJ017,Control,60,Male,0,IV,Y,Y,1.4,0,Overall Survival
+SUBJ018,Control,71,Female,1,III,Y,Y,0.3,1,Overall Survival
+SUBJ019,Control,80,Male,1,III,Y,Y,0.4,1,Overall Survival
+SUBJ020,Treatment A,53,Male,0,IV,Y,Y,37.4,1,Overall Survival
+SUBJ021,Control,77,Female,0,IV,Y,Y,1.4,0,Overall Survival
+SUBJ022,Treatment A,79,Female,1,IV,Y,Y,30.1,1,Overall Survival
+SUBJ023,Treatment A,64,Male,1,III,Y,Y,104.9,0,Overall Survival
+SUBJ024,Treatment A,69,Male,1,IV,Y,Y,4.1,0,Overall Survival
+SUBJ025,Treatment A,48,Female,0,IV,Y,Y,2.4,0,Overall Survival
+SUBJ026,Treatment A,66,Female,2,IV,Y,Y,70,0,Overall Survival
+SUBJ027,Treatment A,58,Female,0,IV,Y,Y,3.4,1,Overall Survival
+SUBJ028,Control,61,Male,1,IV,Y,Y,30.3,0,Overall Survival
+SUBJ029,Control,66,Male,0,III,Y,Y,19,0,Overall Survival
+SUBJ030,Treatment A,70,Male,1,IV,Y,Y,19,0,Overall Survival
+SUBJ031,Treatment A,62,Male,1,IV,Y,Y,15,0,Overall Survival
+SUBJ032,Control,83,Female,1,IV,Y,Y,6.8,0,Overall Survival
+SUBJ033,Treatment A,67,Male,2,IV,Y,Y,4.1,1,Overall Survival
+SUBJ034,Control,60,Male,0,IV,Y,Y,51.9,0,Overall Survival
+SUBJ035,Treatment A,66,Female,2,IV,Y,Y,7.3,1,Overall Survival
+SUBJ036,Control,61,Male,2,III,Y,Y,7.4,0,Overall Survival
+SUBJ037,Control,53,Female,0,IV,Y,Y,0.4,1,Overall Survival
+SUBJ038,Treatment A,66,Male,0,IV,Y,Y,64.8,1,Overall Survival
+SUBJ039,Control,70,Female,1,IV,Y,Y,12.8,0,Overall Survival
+SUBJ040,Treatment A,65,Male,0,IV,Y,Y,6.3,0,Overall Survival
+SUBJ041,Treatment A,65,Male,0,IV,Y,Y,25.8,1,Overall Survival
+SUBJ042,Treatment A,63,Female,2,IV,Y,Y,48.2,0,Overall Survival
+SUBJ043,Treatment A,69,Female,0,III,Y,Y,5.2,1,Overall Survival
+SUBJ044,Control,52,Female,2,IV,Y,Y,30.9,0,Overall Survival
+SUBJ045,Treatment A,71,Female,2,IV,Y,Y,5.3,0,Overall Survival
+SUBJ046,Control,55,Male,0,IV,Y,Y,12,0,Overall Survival
+SUBJ047,Control,65,Female,1,IV,Y,Y,2.9,1,Overall Survival
+SUBJ048,Control,68,Male,0,IV,Y,Y,4.2,0,Overall Survival
+SUBJ049,Treatment A,64,Male,1,IV,Y,Y,40.5,0,Overall Survival
+SUBJ050,Control,50,Female,1,III,Y,Y,19.7,0,Overall Survival
+SUBJ051,Control,62,Male,2,IV,Y,Y,1.7,0,Overall Survival
+SUBJ052,Control,65,Male,1,III,Y,Y,43.2,0,Overall Survival
+SUBJ053,Treatment A,70,Female,1,IV,Y,Y,4.8,0,Overall Survival
+SUBJ054,Control,66,Male,1,IV,Y,Y,11,1,Overall Survival
+SUBJ055,Treatment A,67,Male,1,IV,Y,Y,10,0,Overall Survival
+SUBJ056,Control,71,Male,0,IV,Y,Y,14.3,0,Overall Survival
+SUBJ057,Control,56,Female,0,IV,Y,Y,14.2,0,Overall Survival
+SUBJ058,Treatment A,57,Male,0,IV,Y,Y,21.2,1,Overall Survival
+SUBJ059,Treatment A,62,Male,1,III,Y,Y,11.5,0,Overall Survival
+SUBJ060,Treatment A,65,Female,0,III,Y,Y,23,0,Overall Survival
+SUBJ061,Control,73,Male,1,IV,Y,Y,5.7,0,Overall Survival
+SUBJ062,Control,55,Female,1,IV,Y,Y,12.5,0,Overall Survival
+SUBJ063,Control,55,Female,0,IV,Y,Y,4,1,Overall Survival
+SUBJ064,Control,68,Female,1,IV,Y,Y,15.6,0,Overall Survival
+SUBJ065,Treatment A,59,Female,2,III,Y,Y,36.7,0,Overall Survival
+SUBJ066,Treatment A,60,Male,0,IV,Y,Y,6.9,0,Overall Survival
+SUBJ067,Control,67,Male,0,IV,Y,Y,25.3,0,Overall Survival
+SUBJ068,Control,57,Male,1,IV,Y,Y,10.9,1,Overall Survival
+SUBJ069,Treatment A,56,Female,0,IV,Y,Y,3.6,0,Overall Survival
+SUBJ070,Control,60,Female,0,IV,Y,Y,20.7,0,Overall Survival
+SUBJ071,Control,59,Female,1,III,Y,Y,48.5,1,Overall Survival
+SUBJ072,Control,57,Female,2,III,Y,Y,2.5,0,Overall Survival
+SUBJ073,Control,69,Male,0,IV,Y,Y,5.3,1,Overall Survival
+SUBJ074,Control,58,Female,1,III,Y,Y,25.8,0,Overall Survival
+SUBJ075,Control,63,Female,1,III,Y,Y,14.6,0,Overall Survival
+SUBJ076,Control,63,Female,0,IV,Y,Y,6.5,0,Overall Survival
+SUBJ077,Control,47,Male,1,IV,Y,Y,8.3,0,Overall Survival
+SUBJ078,Treatment A,65,Male,0,IV,Y,Y,15.7,1,Overall Survival
+SUBJ079,Control,74,Male,2,IV,Y,Y,0.3,1,Overall Survival
+SUBJ080,Treatment A,62,Female,1,IV,Y,Y,27.6,0,Overall Survival
+SUBJ081,Treatment A,56,Female,0,IV,Y,Y,56,0,Overall Survival
+SUBJ082,Control,72,Female,0,III,Y,Y,10.4,0,Overall Survival
+SUBJ083,Control,64,Female,0,III,Y,Y,0.6,1,Overall Survival
+SUBJ084,Control,70,Male,1,IV,Y,Y,6.7,0,Overall Survival
+SUBJ085,Treatment A,64,Female,1,III,Y,Y,58.5,0,Overall Survival
+SUBJ086,Control,67,Female,1,III,Y,Y,58.1,0,Overall Survival
+SUBJ087,Treatment A,74,Male,1,IV,Y,Y,0.1,0,Overall Survival
+SUBJ088,Treatment A,67,Female,1,IV,Y,Y,0.3,0,Overall Survival
+SUBJ089,Treatment A,65,Male,0,IV,Y,Y,2.4,0,Overall Survival
+SUBJ090,Control,57,Female,1,III,Y,Y,4.5,1,Overall Survival
+SUBJ091,Treatment A,67,Female,1,IV,Y,Y,7.9,1,Overall Survival
+SUBJ092,Control,59,Female,1,III,Y,Y,16.2,1,Overall Survival
+SUBJ093,Control,79,Male,2,IV,Y,Y,6.7,0,Overall Survival
+SUBJ094,Treatment A,65,Female,1,IV,Y,Y,5.7,0,Overall Survival
+SUBJ095,Control,56,Female,0,IV,Y,Y,12.9,0,Overall Survival
+SUBJ096,Treatment A,75,Female,0,IV,Y,Y,5.5,0,Overall Survival
+SUBJ097,Treatment A,58,Male,0,IV,Y,Y,6.9,0,Overall Survival
+SUBJ098,Treatment A,49,Male,1,IV,Y,Y,56.1,0,Overall Survival
+SUBJ099,Treatment A,54,Male,1,IV,Y,Y,7.4,0,Overall Survival
+SUBJ100,Control,62,Female,1,III,Y,Y,3.3,0,Overall Survival
+SUBJ101,Treatment A,59,Male,0,III,Y,Y,7.9,1,Overall Survival
+SUBJ102,Control,66,Female,0,IV,Y,Y,22.3,0,Overall Survival
+SUBJ103,Control,60,Female,2,IV,Y,Y,13.4,0,Overall Survival
+SUBJ104,Control,47,Male,1,IV,Y,Y,26.4,0,Overall Survival
+SUBJ105,Control,60,Male,0,IV,Y,Y,14.4,0,Overall Survival
+SUBJ106,Treatment A,76,Female,1,IV,Y,Y,61.7,1,Overall Survival
+SUBJ107,Treatment A,58,Female,0,IV,Y,Y,53.1,0,Overall Survival
+SUBJ108,Control,57,Female,2,IV,Y,Y,0.4,0,Overall Survival
+SUBJ109,Control,61,Female,2,IV,Y,Y,16.7,0,Overall Survival
+SUBJ110,Control,75,Female,1,IV,Y,Y,11.3,1,Overall Survival
+SUBJ111,Treatment A,55,Male,0,III,Y,Y,13,0,Overall Survival
+SUBJ112,Control,68,Male,1,IV,Y,Y,7.5,0,Overall Survival
+SUBJ113,Control,57,Male,0,IV,Y,Y,10.7,0,Overall Survival
+SUBJ114,Treatment A,59,Female,1,III,Y,Y,15.5,1,Overall Survival
+SUBJ115,Control,59,Male,2,IV,Y,Y,2.5,1,Overall Survival
+SUBJ116,Control,68,Female,2,IV,Y,Y,2.2,0,Overall Survival
+SUBJ117,Treatment A,67,Male,0,IV,Y,Y,13.5,0,Overall Survival
+SUBJ118,Control,71,Male,1,IV,Y,Y,10.1,0,Overall Survival
+SUBJ119,Control,71,Female,2,III,Y,Y,0.2,0,Overall Survival
+SUBJ120,Control,79,Female,1,IV,Y,Y,27.6,1,Overall Survival
+SUBJ121,Treatment A,63,Female,0,IV,Y,Y,25.6,0,Overall Survival
+SUBJ122,Treatment A,42,Female,0,IV,Y,Y,53.6,0,Overall Survival
+SUBJ123,Control,58,Male,2,III,Y,Y,18.7,0,Overall Survival
+SUBJ124,Treatment A,56,Female,2,IV,Y,Y,4.2,1,Overall Survival
+SUBJ125,Control,60,Female,0,IV,Y,Y,16.3,1,Overall Survival
+SUBJ126,Control,71,Male,0,IV,Y,Y,8.3,0,Overall Survival
+SUBJ127,Control,57,Male,0,IV,Y,Y,10.8,0,Overall Survival
+SUBJ128,Control,56,Female,2,IV,Y,Y,10.7,1,Overall Survival
+SUBJ129,Control,66,Male,2,IV,Y,Y,5.7,0,Overall Survival
+SUBJ130,Treatment A,68,Male,1,IV,Y,Y,5.7,0,Overall Survival
+SUBJ131,Control,60,Female,0,IV,Y,Y,8.1,0,Overall Survival
+SUBJ132,Treatment A,65,Female,0,IV,Y,Y,8,0,Overall Survival
+SUBJ133,Treatment A,66,Male,1,IV,Y,Y,31.3,0,Overall Survival
+SUBJ134,Treatment A,65,Female,1,IV,Y,Y,56.5,0,Overall Survival
+SUBJ135,Control,57,Male,1,III,Y,Y,11.6,0,Overall Survival
+SUBJ136,Treatment A,68,Female,2,IV,Y,Y,43.6,0,Overall Survival
+SUBJ137,Treatment A,44,Female,2,IV,Y,Y,44.2,0,Overall Survival
+SUBJ138,Treatment A,67,Male,2,IV,Y,Y,5.2,1,Overall Survival
+SUBJ139,Control,65,Male,2,IV,Y,Y,0.5,1,Overall Survival
+SUBJ140,Treatment A,78,Male,1,IV,Y,Y,1.8,0,Overall Survival
+SUBJ141,Treatment A,64,Male,1,III,Y,Y,30.3,0,Overall Survival
+SUBJ142,Control,63,Female,2,IV,Y,Y,2.4,0,Overall Survival
+SUBJ143,Control,72,Male,1,IV,Y,Y,4.9,1,Overall Survival
+SUBJ144,Control,68,Female,2,IV,Y,Y,36,0,Overall Survival
+SUBJ145,Control,62,Male,1,III,Y,Y,16.8,1,Overall Survival
+SUBJ146,Control,62,Male,0,III,Y,Y,5.9,1,Overall Survival
+SUBJ147,Control,63,Male,1,III,Y,Y,25.3,0,Overall Survival
+SUBJ148,Control,53,Female,1,III,Y,Y,35.4,1,Overall Survival
+SUBJ149,Treatment A,72,Male,1,III,Y,Y,12.6,0,Overall Survival
+SUBJ150,Control,58,Female,1,IV,Y,Y,3,1,Overall Survival
+SUBJ151,Control,60,Female,0,IV,Y,Y,2.2,0,Overall Survival
+SUBJ152,Treatment A,68,Male,1,IV,Y,Y,45.9,1,Overall Survival
+SUBJ153,Control,59,Female,0,IV,Y,Y,0.4,0,Overall Survival
+SUBJ154,Control,61,Female,1,IV,Y,Y,6.3,1,Overall Survival
+SUBJ155,Treatment A,74,Male,2,IV,Y,Y,17.3,1,Overall Survival
+SUBJ156,Treatment A,57,Male,1,IV,Y,Y,8.1,1,Overall Survival
+SUBJ157,Treatment A,60,Female,1,III,Y,Y,16.2,1,Overall Survival
+SUBJ158,Treatment A,74,Female,2,IV,Y,Y,9,1,Overall Survival
+SUBJ159,Control,59,Male,1,IV,Y,Y,14.1,0,Overall Survival
+SUBJ160,Control,58,Female,1,IV,Y,Y,26.6,0,Overall Survival
+SUBJ161,Treatment A,64,Male,0,IV,Y,Y,8.9,0,Overall Survival
+SUBJ162,Treatment A,67,Female,0,III,Y,Y,40.6,0,Overall Survival
+SUBJ163,Control,57,Female,2,III,Y,Y,10.4,0,Overall Survival
+SUBJ164,Treatment A,61,Male,1,III,Y,Y,3.8,0,Overall Survival
+SUBJ165,Control,61,Female,1,IV,Y,Y,8.3,0,Overall Survival
+SUBJ166,Treatment A,54,Female,2,IV,Y,Y,9.9,0,Overall Survival
+SUBJ167,Control,62,Male,1,III,Y,Y,24.9,1,Overall Survival
+SUBJ168,Treatment A,76,Female,1,IV,Y,Y,35.9,1,Overall Survival
+SUBJ169,Control,69,Male,2,III,Y,Y,24.1,1,Overall Survival
+SUBJ170,Control,56,Male,1,IV,Y,Y,3.6,0,Overall Survival
+SUBJ171,Treatment A,65,Female,2,IV,Y,Y,6,0,Overall Survival
+SUBJ172,Treatment A,60,Female,0,IV,Y,Y,78.3,0,Overall Survival
+SUBJ173,Treatment A,61,Female,2,IV,Y,Y,2.5,0,Overall Survival
+SUBJ174,Control,69,Female,2,IV,Y,Y,54.1,0,Overall Survival
+SUBJ175,Treatment A,67,Female,0,IV,Y,Y,12.1,1,Overall Survival
+SUBJ176,Treatment A,69,Male,1,IV,Y,Y,1.4,0,Overall Survival
+SUBJ177,Control,66,Male,1,IV,Y,Y,13.8,1,Overall Survival
+SUBJ178,Treatment A,56,Female,0,IV,Y,Y,44.3,1,Overall Survival
+SUBJ179,Treatment A,58,Female,1,IV,Y,Y,2.5,0,Overall Survival
+SUBJ180,Treatment A,52,Male,1,IV,Y,Y,8.8,1,Overall Survival
+SUBJ181,Treatment A,67,Male,2,IV,Y,Y,11.2,0,Overall Survival
+SUBJ182,Control,73,Female,1,IV,Y,Y,9.4,0,Overall Survival
+SUBJ183,Treatment A,49,Female,0,IV,Y,Y,3.7,1,Overall Survival
+SUBJ184,Control,63,Female,1,IV,Y,Y,6.4,1,Overall Survival
+SUBJ185,Treatment A,66,Female,1,III,Y,Y,61.5,0,Overall Survival
+SUBJ186,Control,60,Male,1,IV,Y,Y,3.4,1,Overall Survival
+SUBJ187,Control,55,Male,2,IV,Y,Y,4.4,1,Overall Survival
+SUBJ188,Treatment A,54,Male,0,IV,Y,Y,21.3,0,Overall Survival
+SUBJ189,Treatment A,72,Male,1,IV,Y,Y,13.6,0,Overall Survival
+SUBJ190,Treatment A,60,Female,1,IV,Y,Y,45.5,0,Overall Survival
+SUBJ191,Control,71,Female,1,IV,Y,Y,14.4,0,Overall Survival
+SUBJ192,Control,57,Female,0,IV,Y,Y,4.4,0,Overall Survival
+SUBJ193,Treatment A,72,Male,0,IV,Y,Y,3.3,1,Overall Survival
+SUBJ194,Control,66,Male,1,IV,Y,Y,13.5,0,Overall Survival
+SUBJ195,Control,62,Female,1,IV,Y,Y,6.5,0,Overall Survival
+SUBJ196,Treatment A,71,Female,1,IV,Y,Y,13.5,0,Overall Survival
+SUBJ197,Treatment A,59,Female,1,IV,Y,Y,20,0,Overall Survival
+SUBJ198,Treatment A,59,Male,0,III,Y,Y,2.7,1,Overall Survival
+SUBJ199,Treatment A,62,Female,1,IV,Y,Y,2.6,1,Overall Survival
+SUBJ200,Treatment A,61,Male,1,IV,Y,Y,11.2,0,Overall Survival

@@ -1,0 +1,201 @@
+usubjid,trt,age,sex,ecog,cancer_stage,ittfl,saffl
+SUBJ001,Control,72,Female,2,III,Y,Y
+SUBJ002,Control,58,Male,1,IV,Y,Y
+SUBJ003,Control,60,Female,0,IV,Y,Y
+SUBJ004,Treatment A,53,Male,0,IV,Y,Y
+SUBJ005,Control,70,Male,1,IV,Y,Y
+SUBJ006,Control,66,Female,2,III,Y,Y
+SUBJ007,Control,49,Male,1,III,Y,Y
+SUBJ008,Treatment A,74,Female,2,IV,Y,Y
+SUBJ009,Treatment A,53,Female,1,IV,Y,Y
+SUBJ010,Treatment A,54,Male,0,IV,Y,Y
+SUBJ011,Control,50,Female,1,IV,Y,Y
+SUBJ012,Control,52,Male,0,III,Y,Y
+SUBJ013,Treatment A,59,Female,2,IV,Y,Y
+SUBJ014,Treatment A,66,Female,0,IV,Y,Y
+SUBJ015,Treatment A,56,Female,2,IV,Y,Y
+SUBJ016,Treatment A,60,Female,0,IV,Y,Y
+SUBJ017,Control,60,Male,0,IV,Y,Y
+SUBJ018,Control,71,Female,1,III,Y,Y
+SUBJ019,Control,80,Male,1,III,Y,Y
+SUBJ020,Treatment A,53,Male,0,IV,Y,Y
+SUBJ021,Control,77,Female,0,IV,Y,Y
+SUBJ022,Treatment A,79,Female,1,IV,Y,Y
+SUBJ023,Treatment A,64,Male,1,III,Y,Y
+SUBJ024,Treatment A,69,Male,1,IV,Y,Y
+SUBJ025,Treatment A,48,Female,0,IV,Y,Y
+SUBJ026,Treatment A,66,Female,2,IV,Y,Y
+SUBJ027,Treatment A,58,Female,0,IV,Y,Y
+SUBJ028,Control,61,Male,1,IV,Y,Y
+SUBJ029,Control,66,Male,0,III,Y,Y
+SUBJ030,Treatment A,70,Male,1,IV,Y,Y
+SUBJ031,Treatment A,62,Male,1,IV,Y,Y
+SUBJ032,Control,83,Female,1,IV,Y,Y
+SUBJ033,Treatment A,67,Male,2,IV,Y,Y
+SUBJ034,Control,60,Male,0,IV,Y,Y
+SUBJ035,Treatment A,66,Female,2,IV,Y,Y
+SUBJ036,Control,61,Male,2,III,Y,Y
+SUBJ037,Control,53,Female,0,IV,Y,Y
+SUBJ038,Treatment A,66,Male,0,IV,Y,Y
+SUBJ039,Control,70,Female,1,IV,Y,Y
+SUBJ040,Treatment A,65,Male,0,IV,Y,Y
+SUBJ041,Treatment A,65,Male,0,IV,Y,Y
+SUBJ042,Treatment A,63,Female,2,IV,Y,Y
+SUBJ043,Treatment A,69,Female,0,III,Y,Y
+SUBJ044,Control,52,Female,2,IV,Y,Y
+SUBJ045,Treatment A,71,Female,2,IV,Y,Y
+SUBJ046,Control,55,Male,0,IV,Y,Y
+SUBJ047,Control,65,Female,1,IV,Y,Y
+SUBJ048,Control,68,Male,0,IV,Y,Y
+SUBJ049,Treatment A,64,Male,1,IV,Y,Y
+SUBJ050,Control,50,Female,1,III,Y,Y
+SUBJ051,Control,62,Male,2,IV,Y,Y
+SUBJ052,Control,65,Male,1,III,Y,Y
+SUBJ053,Treatment A,70,Female,1,IV,Y,Y
+SUBJ054,Control,66,Male,1,IV,Y,Y
+SUBJ055,Treatment A,67,Male,1,IV,Y,Y
+SUBJ056,Control,71,Male,0,IV,Y,Y
+SUBJ057,Control,56,Female,0,IV,Y,Y
+SUBJ058,Treatment A,57,Male,0,IV,Y,Y
+SUBJ059,Treatment A,62,Male,1,III,Y,Y
+SUBJ060,Treatment A,65,Female,0,III,Y,Y
+SUBJ061,Control,73,Male,1,IV,Y,Y
+SUBJ062,Control,55,Female,1,IV,Y,Y
+SUBJ063,Control,55,Female,0,IV,Y,Y
+SUBJ064,Control,68,Female,1,IV,Y,Y
+SUBJ065,Treatment A,59,Female,2,III,Y,Y
+SUBJ066,Treatment A,60,Male,0,IV,Y,Y
+SUBJ067,Control,67,Male,0,IV,Y,Y
+SUBJ068,Control,57,Male,1,IV,Y,Y
+SUBJ069,Treatment A,56,Female,0,IV,Y,Y
+SUBJ070,Control,60,Female,0,IV,Y,Y
+SUBJ071,Control,59,Female,1,III,Y,Y
+SUBJ072,Control,57,Female,2,III,Y,Y
+SUBJ073,Control,69,Male,0,IV,Y,Y
+SUBJ074,Control,58,Female,1,III,Y,Y
+SUBJ075,Control,63,Female,1,III,Y,Y
+SUBJ076,Control,63,Female,0,IV,Y,Y
+SUBJ077,Control,47,Male,1,IV,Y,Y
+SUBJ078,Treatment A,65,Male,0,IV,Y,Y
+SUBJ079,Control,74,Male,2,IV,Y,Y
+SUBJ080,Treatment A,62,Female,1,IV,Y,Y
+SUBJ081,Treatment A,56,Female,0,IV,Y,Y
+SUBJ082,Control,72,Female,0,III,Y,Y
+SUBJ083,Control,64,Female,0,III,Y,Y
+SUBJ084,Control,70,Male,1,IV,Y,Y
+SUBJ085,Treatment A,64,Female,1,III,Y,Y
+SUBJ086,Control,67,Female,1,III,Y,Y
+SUBJ087,Treatment A,74,Male,1,IV,Y,Y
+SUBJ088,Treatment A,67,Female,1,IV,Y,Y
+SUBJ089,Treatment A,65,Male,0,IV,Y,Y
+SUBJ090,Control,57,Female,1,III,Y,Y
+SUBJ091,Treatment A,67,Female,1,IV,Y,Y
+SUBJ092,Control,59,Female,1,III,Y,Y
+SUBJ093,Control,79,Male,2,IV,Y,Y
+SUBJ094,Treatment A,65,Female,1,IV,Y,Y
+SUBJ095,Control,56,Female,0,IV,Y,Y
+SUBJ096,Treatment A,75,Female,0,IV,Y,Y
+SUBJ097,Treatment A,58,Male,0,IV,Y,Y
+SUBJ098,Treatment A,49,Male,1,IV,Y,Y
+SUBJ099,Treatment A,54,Male,1,IV,Y,Y
+SUBJ100,Control,62,Female,1,III,Y,Y
+SUBJ101,Treatment A,59,Male,0,III,Y,Y
+SUBJ102,Control,66,Female,0,IV,Y,Y
+SUBJ103,Control,60,Female,2,IV,Y,Y
+SUBJ104,Control,47,Male,1,IV,Y,Y
+SUBJ105,Control,60,Male,0,IV,Y,Y
+SUBJ106,Treatment A,76,Female,1,IV,Y,Y
+SUBJ107,Treatment A,58,Female,0,IV,Y,Y
+SUBJ108,Control,57,Female,2,IV,Y,Y
+SUBJ109,Control,61,Female,2,IV,Y,Y
+SUBJ110,Control,75,Female,1,IV,Y,Y
+SUBJ111,Treatment A,55,Male,0,III,Y,Y
+SUBJ112,Control,68,Male,1,IV,Y,Y
+SUBJ113,Control,57,Male,0,IV,Y,Y
+SUBJ114,Treatment A,59,Female,1,III,Y,Y
+SUBJ115,Control,59,Male,2,IV,Y,Y
+SUBJ116,Control,68,Female,2,IV,Y,Y
+SUBJ117,Treatment A,67,Male,0,IV,Y,Y
+SUBJ118,Control,71,Male,1,IV,Y,Y
+SUBJ119,Control,71,Female,2,III,Y,Y
+SUBJ120,Control,79,Female,1,IV,Y,Y
+SUBJ121,Treatment A,63,Female,0,IV,Y,Y
+SUBJ122,Treatment A,42,Female,0,IV,Y,Y
+SUBJ123,Control,58,Male,2,III,Y,Y
+SUBJ124,Treatment A,56,Female,2,IV,Y,Y
+SUBJ125,Control,60,Female,0,IV,Y,Y
+SUBJ126,Control,71,Male,0,IV,Y,Y
+SUBJ127,Control,57,Male,0,IV,Y,Y
+SUBJ128,Control,56,Female,2,IV,Y,Y
+SUBJ129,Control,66,Male,2,IV,Y,Y
+SUBJ130,Treatment A,68,Male,1,IV,Y,Y
+SUBJ131,Control,60,Female,0,IV,Y,Y
+SUBJ132,Treatment A,65,Female,0,IV,Y,Y
+SUBJ133,Treatment A,66,Male,1,IV,Y,Y
+SUBJ134,Treatment A,65,Female,1,IV,Y,Y
+SUBJ135,Control,57,Male,1,III,Y,Y
+SUBJ136,Treatment A,68,Female,2,IV,Y,Y
+SUBJ137,Treatment A,44,Female,2,IV,Y,Y
+SUBJ138,Treatment A,67,Male,2,IV,Y,Y
+SUBJ139,Control,65,Male,2,IV,Y,Y
+SUBJ140,Treatment A,78,Male,1,IV,Y,Y
+SUBJ141,Treatment A,64,Male,1,III,Y,Y
+SUBJ142,Control,63,Female,2,IV,Y,Y
+SUBJ143,Control,72,Male,1,IV,Y,Y
+SUBJ144,Control,68,Female,2,IV,Y,Y
+SUBJ145,Control,62,Male,1,III,Y,Y
+SUBJ146,Control,62,Male,0,III,Y,Y
+SUBJ147,Control,63,Male,1,III,Y,Y
+SUBJ148,Control,53,Female,1,III,Y,Y
+SUBJ149,Treatment A,72,Male,1,III,Y,Y
+SUBJ150,Control,58,Female,1,IV,Y,Y
+SUBJ151,Control,60,Female,0,IV,Y,Y
+SUBJ152,Treatment A,68,Male,1,IV,Y,Y
+SUBJ153,Control,59,Female,0,IV,Y,Y
+SUBJ154,Control,61,Female,1,IV,Y,Y
+SUBJ155,Treatment A,74,Male,2,IV,Y,Y
+SUBJ156,Treatment A,57,Male,1,IV,Y,Y
+SUBJ157,Treatment A,60,Female,1,III,Y,Y
+SUBJ158,Treatment A,74,Female,2,IV,Y,Y
+SUBJ159,Control,59,Male,1,IV,Y,Y
+SUBJ160,Control,58,Female,1,IV,Y,Y
+SUBJ161,Treatment A,64,Male,0,IV,Y,Y
+SUBJ162,Treatment A,67,Female,0,III,Y,Y
+SUBJ163,Control,57,Female,2,III,Y,Y
+SUBJ164,Treatment A,61,Male,1,III,Y,Y
+SUBJ165,Control,61,Female,1,IV,Y,Y
+SUBJ166,Treatment A,54,Female,2,IV,Y,Y
+SUBJ167,Control,62,Male,1,III,Y,Y
+SUBJ168,Treatment A,76,Female,1,IV,Y,Y
+SUBJ169,Control,69,Male,2,III,Y,Y
+SUBJ170,Control,56,Male,1,IV,Y,Y
+SUBJ171,Treatment A,65,Female,2,IV,Y,Y
+SUBJ172,Treatment A,60,Female,0,IV,Y,Y
+SUBJ173,Treatment A,61,Female,2,IV,Y,Y
+SUBJ174,Control,69,Female,2,IV,Y,Y
+SUBJ175,Treatment A,67,Female,0,IV,Y,Y
+SUBJ176,Treatment A,69,Male,1,IV,Y,Y
+SUBJ177,Control,66,Male,1,IV,Y,Y
+SUBJ178,Treatment A,56,Female,0,IV,Y,Y
+SUBJ179,Treatment A,58,Female,1,IV,Y,Y
+SUBJ180,Treatment A,52,Male,1,IV,Y,Y
+SUBJ181,Treatment A,67,Male,2,IV,Y,Y
+SUBJ182,Control,73,Female,1,IV,Y,Y
+SUBJ183,Treatment A,49,Female,0,IV,Y,Y
+SUBJ184,Control,63,Female,1,IV,Y,Y
+SUBJ185,Treatment A,66,Female,1,III,Y,Y
+SUBJ186,Control,60,Male,1,IV,Y,Y
+SUBJ187,Control,55,Male,2,IV,Y,Y
+SUBJ188,Treatment A,54,Male,0,IV,Y,Y
+SUBJ189,Treatment A,72,Male,1,IV,Y,Y
+SUBJ190,Treatment A,60,Female,1,IV,Y,Y
+SUBJ191,Control,71,Female,1,IV,Y,Y
+SUBJ192,Control,57,Female,0,IV,Y,Y
+SUBJ193,Treatment A,72,Male,0,IV,Y,Y
+SUBJ194,Control,66,Male,1,IV,Y,Y
+SUBJ195,Control,62,Female,1,IV,Y,Y
+SUBJ196,Treatment A,71,Female,1,IV,Y,Y
+SUBJ197,Treatment A,59,Female,1,IV,Y,Y
+SUBJ198,Treatment A,59,Male,0,III,Y,Y
+SUBJ199,Treatment A,62,Female,1,IV,Y,Y
+SUBJ200,Treatment A,61,Male,1,IV,Y,Y

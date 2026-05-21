@@ -1,0 +1,9 @@
+variable,Control,Treatment A
+"Age, mean (SD)",62.8 (7.3),63 (7.4)
+Sex: Female,56 (53.8%),52 (54.2%)
+Sex: Male,48 (46.2%),44 (45.8%)
+ECOG: 0,30 (28.8%),36 (37.5%)
+ECOG: 1,50 (48.1%),41 (42.7%)
+ECOG: 2,24 (23.1%),19 (19.8%)
+Cancer Stage: III,30 (28.8%),16 (16.7%)
+Cancer Stage: IV,74 (71.2%),80 (83.3%)

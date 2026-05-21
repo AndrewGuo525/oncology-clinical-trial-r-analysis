@@ -1,0 +1,601 @@
+usubjid,aeterm,aesev,trtemfl,trt
+SUBJ001,Neutropenia,MILD,Y,Control
+SUBJ001,Headache,MODERATE,Y,Control
+SUBJ001,Anemia,MODERATE,Y,Control
+SUBJ002,Neutropenia,SEVERE,Y,Control
+SUBJ002,Anemia,MILD,N,Control
+SUBJ002,Diarrhea,MILD,Y,Control
+SUBJ003,Headache,MODERATE,Y,Control
+SUBJ003,Diarrhea,MODERATE,Y,Control
+SUBJ003,Headache,MODERATE,Y,Control
+SUBJ003,Nausea,MILD,Y,Control
+SUBJ003,Anemia,MODERATE,Y,Control
+SUBJ003,Nausea,SEVERE,Y,Control
+SUBJ004,Neutropenia,SEVERE,N,Treatment A
+SUBJ004,Anemia,MILD,Y,Treatment A
+SUBJ005,Diarrhea,MILD,Y,Control
+SUBJ005,Neutropenia,SEVERE,Y,Control
+SUBJ006,Diarrhea,MILD,N,Control
+SUBJ006,Diarrhea,MODERATE,Y,Control
+SUBJ006,Headache,SEVERE,Y,Control
+SUBJ006,Fatigue,MILD,Y,Control
+SUBJ007,Fatigue,MODERATE,Y,Control
+SUBJ008,Diarrhea,MODERATE,Y,Treatment A
+SUBJ008,Diarrhea,MODERATE,N,Treatment A
+SUBJ008,Neutropenia,MODERATE,N,Treatment A
+SUBJ008,Diarrhea,SEVERE,N,Treatment A
+SUBJ008,Diarrhea,MILD,Y,Treatment A
+SUBJ008,Neutropenia,SEVERE,Y,Treatment A
+SUBJ009,Headache,MILD,Y,Treatment A
+SUBJ009,Nausea,MODERATE,Y,Treatment A
+SUBJ009,Diarrhea,MODERATE,Y,Treatment A
+SUBJ009,Fatigue,MILD,Y,Treatment A
+SUBJ009,Nausea,SEVERE,Y,Treatment A
+SUBJ010,Nausea,MILD,Y,Treatment A
+SUBJ011,Nausea,MILD,Y,Control
+SUBJ011,Diarrhea,SEVERE,Y,Control
+SUBJ012,Anemia,MODERATE,Y,Control
+SUBJ012,Nausea,SEVERE,Y,Control
+SUBJ012,Anemia,MILD,Y,Control
+SUBJ012,Neutropenia,SEVERE,N,Control
+SUBJ013,Diarrhea,MILD,N,Treatment A
+SUBJ013,Neutropenia,MILD,Y,Treatment A
+SUBJ013,Diarrhea,MILD,Y,Treatment A
+SUBJ014,Neutropenia,MILD,Y,Treatment A
+SUBJ014,Anemia,MODERATE,Y,Treatment A
+SUBJ014,Headache,MILD,Y,Treatment A
+SUBJ015,Diarrhea,MILD,Y,Treatment A
+SUBJ015,Fatigue,MILD,Y,Treatment A
+SUBJ017,Nausea,MILD,Y,Control
+SUBJ017,Anemia,MILD,N,Control
+SUBJ017,Nausea,MODERATE,Y,Control
+SUBJ017,Fatigue,MILD,Y,Control
+SUBJ018,Anemia,SEVERE,Y,Control
+SUBJ018,Anemia,MODERATE,Y,Control
+SUBJ018,Headache,MODERATE,Y,Control
+SUBJ018,Neutropenia,MILD,Y,Control
+SUBJ018,Headache,MODERATE,Y,Control
+SUBJ018,Nausea,MODERATE,Y,Control
+SUBJ019,Headache,MILD,Y,Control
+SUBJ019,Headache,MILD,N,Control
+SUBJ019,Nausea,MODERATE,Y,Control
+SUBJ019,Fatigue,MILD,Y,Control
+SUBJ019,Nausea,MILD,Y,Control
+SUBJ020,Anemia,SEVERE,Y,Treatment A
+SUBJ020,Fatigue,MILD,Y,Treatment A
+SUBJ020,Diarrhea,MILD,Y,Treatment A
+SUBJ020,Neutropenia,MODERATE,N,Treatment A
+SUBJ021,Fatigue,MODERATE,Y,Control
+SUBJ021,Headache,MODERATE,Y,Control
+SUBJ021,Neutropenia,MILD,Y,Control
+SUBJ022,Diarrhea,MILD,Y,Treatment A
+SUBJ022,Nausea,MODERATE,Y,Treatment A
+SUBJ023,Fatigue,MODERATE,Y,Treatment A
+SUBJ023,Fatigue,SEVERE,Y,Treatment A
+SUBJ023,Neutropenia,MILD,Y,Treatment A
+SUBJ023,Headache,MILD,Y,Treatment A
+SUBJ024,Neutropenia,MODERATE,Y,Treatment A
+SUBJ025,Fatigue,SEVERE,Y,Treatment A
+SUBJ025,Fatigue,MILD,Y,Treatment A
+SUBJ025,Headache,MILD,Y,Treatment A
+SUBJ026,Headache,MILD,N,Treatment A
+SUBJ026,Headache,MILD,Y,Treatment A
+SUBJ026,Anemia,MODERATE,Y,Treatment A
+SUBJ027,Neutropenia,MILD,Y,Treatment A
+SUBJ028,Nausea,MILD,Y,Control
+SUBJ028,Diarrhea,MILD,Y,Control
+SUBJ029,Headache,MODERATE,Y,Control
+SUBJ029,Nausea,SEVERE,Y,Control
+SUBJ029,Anemia,MILD,Y,Control
+SUBJ030,Anemia,MODERATE,N,Treatment A
+SUBJ030,Fatigue,MODERATE,Y,Treatment A
+SUBJ030,Neutropenia,MODERATE,Y,Treatment A
+SUBJ030,Headache,SEVERE,Y,Treatment A
+SUBJ030,Fatigue,MILD,Y,Treatment A
+SUBJ030,Nausea,MILD,Y,Treatment A
+SUBJ031,Nausea,MILD,Y,Treatment A
+SUBJ031,Nausea,SEVERE,Y,Treatment A
+SUBJ031,Anemia,MODERATE,Y,Treatment A
+SUBJ031,Headache,MILD,Y,Treatment A
+SUBJ031,Neutropenia,MILD,Y,Treatment A
+SUBJ031,Anemia,MILD,Y,Treatment A
+SUBJ032,Anemia,MODERATE,Y,Control
+SUBJ032,Headache,MODERATE,Y,Control
+SUBJ032,Fatigue,MILD,Y,Control
+SUBJ032,Neutropenia,MODERATE,N,Control
+SUBJ033,Diarrhea,MILD,Y,Treatment A
+SUBJ033,Headache,MILD,Y,Treatment A
+SUBJ033,Diarrhea,SEVERE,Y,Treatment A
+SUBJ033,Fatigue,SEVERE,Y,Treatment A
+SUBJ033,Diarrhea,MILD,Y,Treatment A
+SUBJ034,Fatigue,MILD,N,Control
+SUBJ034,Neutropenia,MILD,Y,Control
+SUBJ034,Diarrhea,MILD,Y,Control
+SUBJ034,Neutropenia,MILD,Y,Control
+SUBJ034,Fatigue,MILD,Y,Control
+SUBJ035,Anemia,MILD,Y,Treatment A
+SUBJ035,Anemia,SEVERE,Y,Treatment A
+SUBJ035,Anemia,MILD,Y,Treatment A
+SUBJ036,Headache,MILD,Y,Control
+SUBJ036,Neutropenia,MILD,Y,Control
+SUBJ036,Headache,MODERATE,Y,Control
+SUBJ038,Neutropenia,MILD,N,Treatment A
+SUBJ038,Fatigue,MODERATE,N,Treatment A
+SUBJ038,Neutropenia,MILD,Y,Treatment A
+SUBJ038,Headache,MILD,N,Treatment A
+SUBJ038,Anemia,MILD,Y,Treatment A
+SUBJ038,Nausea,MODERATE,Y,Treatment A
+SUBJ039,Neutropenia,MILD,Y,Control
+SUBJ039,Nausea,SEVERE,Y,Control
+SUBJ039,Fatigue,MILD,Y,Control
+SUBJ040,Fatigue,SEVERE,N,Treatment A
+SUBJ040,Fatigue,MILD,N,Treatment A
+SUBJ041,Fatigue,MILD,Y,Treatment A
+SUBJ041,Neutropenia,MODERATE,Y,Treatment A
+SUBJ042,Headache,MODERATE,N,Treatment A
+SUBJ042,Diarrhea,SEVERE,Y,Treatment A
+SUBJ042,Neutropenia,SEVERE,Y,Treatment A
+SUBJ042,Headache,SEVERE,Y,Treatment A
+SUBJ042,Fatigue,SEVERE,Y,Treatment A
+SUBJ042,Anemia,MODERATE,Y,Treatment A
+SUBJ043,Headache,MODERATE,Y,Treatment A
+SUBJ043,Nausea,MILD,Y,Treatment A
+SUBJ044,Neutropenia,MILD,Y,Control
+SUBJ044,Diarrhea,MILD,Y,Control
+SUBJ044,Headache,MILD,Y,Control
+SUBJ044,Anemia,MODERATE,N,Control
+SUBJ045,Neutropenia,SEVERE,Y,Treatment A
+SUBJ045,Nausea,MILD,N,Treatment A
+SUBJ045,Nausea,SEVERE,N,Treatment A
+SUBJ045,Neutropenia,MODERATE,Y,Treatment A
+SUBJ045,Anemia,MODERATE,Y,Treatment A
+SUBJ046,Anemia,MILD,Y,Control
+SUBJ047,Headache,MODERATE,Y,Control
+SUBJ047,Anemia,MILD,Y,Control
+SUBJ048,Neutropenia,SEVERE,Y,Control
+SUBJ048,Nausea,MILD,N,Control
+SUBJ048,Fatigue,MODERATE,N,Control
+SUBJ049,Neutropenia,MILD,N,Treatment A
+SUBJ049,Nausea,MILD,Y,Treatment A
+SUBJ049,Nausea,MODERATE,Y,Treatment A
+SUBJ050,Nausea,SEVERE,Y,Control
+SUBJ050,Headache,MILD,Y,Control
+SUBJ050,Headache,MILD,Y,Control
+SUBJ051,Diarrhea,MODERATE,Y,Control
+SUBJ052,Headache,MILD,Y,Control
+SUBJ053,Anemia,MILD,Y,Treatment A
+SUBJ053,Anemia,MILD,Y,Treatment A
+SUBJ053,Nausea,MILD,Y,Treatment A
+SUBJ053,Nausea,MILD,Y,Treatment A
+SUBJ053,Diarrhea,MILD,Y,Treatment A
+SUBJ053,Diarrhea,SEVERE,Y,Treatment A
+SUBJ054,Fatigue,SEVERE,Y,Control
+SUBJ054,Fatigue,MILD,N,Control
+SUBJ054,Neutropenia,MILD,Y,Control
+SUBJ055,Headache,SEVERE,Y,Treatment A
+SUBJ055,Anemia,MODERATE,N,Treatment A
+SUBJ055,Headache,MODERATE,Y,Treatment A
+SUBJ055,Nausea,MILD,Y,Treatment A
+SUBJ055,Fatigue,MODERATE,Y,Treatment A
+SUBJ056,Neutropenia,MILD,Y,Control
+SUBJ056,Fatigue,MODERATE,Y,Control
+SUBJ056,Neutropenia,MODERATE,Y,Control
+SUBJ056,Anemia,MILD,Y,Control
+SUBJ056,Neutropenia,MILD,Y,Control
+SUBJ057,Diarrhea,MILD,Y,Control
+SUBJ057,Anemia,MODERATE,Y,Control
+SUBJ057,Fatigue,MILD,Y,Control
+SUBJ058,Headache,MODERATE,Y,Treatment A
+SUBJ058,Neutropenia,SEVERE,N,Treatment A
+SUBJ058,Neutropenia,MILD,Y,Treatment A
+SUBJ058,Headache,MILD,N,Treatment A
+SUBJ059,Headache,MILD,Y,Treatment A
+SUBJ059,Diarrhea,SEVERE,Y,Treatment A
+SUBJ059,Headache,SEVERE,Y,Treatment A
+SUBJ060,Nausea,MILD,Y,Treatment A
+SUBJ061,Diarrhea,MILD,Y,Control
+SUBJ061,Nausea,MILD,Y,Control
+SUBJ061,Diarrhea,MILD,Y,Control
+SUBJ062,Anemia,SEVERE,Y,Control
+SUBJ062,Nausea,MILD,Y,Control
+SUBJ062,Headache,MODERATE,Y,Control
+SUBJ062,Fatigue,MODERATE,Y,Control
+SUBJ062,Diarrhea,MILD,Y,Control
+SUBJ063,Neutropenia,MODERATE,Y,Control
+SUBJ063,Fatigue,MILD,Y,Control
+SUBJ063,Diarrhea,MILD,N,Control
+SUBJ064,Neutropenia,MILD,Y,Control
+SUBJ064,Anemia,SEVERE,Y,Control
+SUBJ064,Diarrhea,MODERATE,Y,Control
+SUBJ064,Diarrhea,MILD,Y,Control
+SUBJ064,Neutropenia,MODERATE,Y,Control
+SUBJ064,Anemia,MILD,Y,Control
+SUBJ065,Diarrhea,MILD,Y,Treatment A
+SUBJ065,Headache,MODERATE,Y,Treatment A
+SUBJ065,Nausea,MILD,Y,Treatment A
+SUBJ065,Neutropenia,MODERATE,Y,Treatment A
+SUBJ066,Neutropenia,MILD,Y,Treatment A
+SUBJ066,Headache,MODERATE,Y,Treatment A
+SUBJ066,Headache,MILD,N,Treatment A
+SUBJ066,Headache,MILD,Y,Treatment A
+SUBJ066,Neutropenia,MODERATE,Y,Treatment A
+SUBJ067,Nausea,MILD,Y,Control
+SUBJ067,Anemia,MILD,Y,Control
+SUBJ067,Fatigue,MILD,Y,Control
+SUBJ068,Diarrhea,SEVERE,Y,Control
+SUBJ068,Anemia,MODERATE,Y,Control
+SUBJ068,Headache,SEVERE,Y,Control
+SUBJ069,Fatigue,MODERATE,N,Treatment A
+SUBJ069,Anemia,MILD,Y,Treatment A
+SUBJ070,Neutropenia,SEVERE,Y,Control
+SUBJ070,Fatigue,MILD,Y,Control
+SUBJ070,Neutropenia,MODERATE,Y,Control
+SUBJ070,Neutropenia,MILD,Y,Control
+SUBJ070,Nausea,MILD,Y,Control
+SUBJ071,Fatigue,MILD,N,Control
+SUBJ072,Fatigue,MILD,Y,Control
+SUBJ072,Anemia,MODERATE,Y,Control
+SUBJ073,Neutropenia,MILD,N,Control
+SUBJ073,Nausea,MILD,Y,Control
+SUBJ073,Nausea,MILD,Y,Control
+SUBJ074,Anemia,MILD,Y,Control
+SUBJ074,Fatigue,MILD,Y,Control
+SUBJ074,Diarrhea,MODERATE,Y,Control
+SUBJ074,Anemia,MODERATE,Y,Control
+SUBJ075,Diarrhea,MILD,Y,Control
+SUBJ075,Neutropenia,MILD,Y,Control
+SUBJ076,Diarrhea,MILD,Y,Control
+SUBJ076,Nausea,MILD,Y,Control
+SUBJ076,Diarrhea,MODERATE,Y,Control
+SUBJ077,Fatigue,MILD,Y,Control
+SUBJ077,Neutropenia,MODERATE,Y,Control
+SUBJ077,Fatigue,SEVERE,Y,Control
+SUBJ078,Fatigue,MILD,Y,Treatment A
+SUBJ079,Headache,MILD,Y,Control
+SUBJ079,Fatigue,SEVERE,Y,Control
+SUBJ079,Anemia,SEVERE,Y,Control
+SUBJ079,Anemia,MODERATE,Y,Control
+SUBJ079,Neutropenia,MILD,Y,Control
+SUBJ080,Headache,SEVERE,Y,Treatment A
+SUBJ080,Nausea,SEVERE,Y,Treatment A
+SUBJ080,Anemia,SEVERE,Y,Treatment A
+SUBJ080,Headache,MODERATE,Y,Treatment A
+SUBJ081,Fatigue,MODERATE,Y,Treatment A
+SUBJ082,Anemia,MILD,N,Control
+SUBJ082,Headache,MODERATE,Y,Control
+SUBJ082,Neutropenia,MILD,Y,Control
+SUBJ082,Diarrhea,MODERATE,Y,Control
+SUBJ083,Nausea,MILD,Y,Control
+SUBJ083,Fatigue,MILD,Y,Control
+SUBJ084,Diarrhea,MILD,Y,Control
+SUBJ084,Nausea,MILD,N,Control
+SUBJ085,Diarrhea,SEVERE,N,Treatment A
+SUBJ085,Anemia,MILD,Y,Treatment A
+SUBJ085,Nausea,MODERATE,Y,Treatment A
+SUBJ085,Anemia,MILD,Y,Treatment A
+SUBJ085,Anemia,MILD,N,Treatment A
+SUBJ085,Neutropenia,MILD,Y,Treatment A
+SUBJ085,Fatigue,MILD,Y,Treatment A
+SUBJ086,Nausea,MODERATE,Y,Control
+SUBJ087,Neutropenia,SEVERE,N,Treatment A
+SUBJ088,Headache,MILD,Y,Treatment A
+SUBJ088,Headache,MODERATE,Y,Treatment A
+SUBJ088,Neutropenia,SEVERE,N,Treatment A
+SUBJ088,Nausea,SEVERE,Y,Treatment A
+SUBJ088,Anemia,MILD,Y,Treatment A
+SUBJ088,Anemia,MILD,Y,Treatment A
+SUBJ089,Neutropenia,MILD,Y,Treatment A
+SUBJ089,Headache,MODERATE,Y,Treatment A
+SUBJ089,Anemia,MODERATE,Y,Treatment A
+SUBJ089,Fatigue,MODERATE,Y,Treatment A
+SUBJ090,Nausea,MODERATE,Y,Control
+SUBJ090,Nausea,MILD,N,Control
+SUBJ091,Anemia,MILD,Y,Treatment A
+SUBJ093,Diarrhea,MODERATE,Y,Control
+SUBJ093,Neutropenia,MODERATE,Y,Control
+SUBJ093,Fatigue,MILD,Y,Control
+SUBJ094,Fatigue,MILD,Y,Treatment A
+SUBJ094,Anemia,MILD,Y,Treatment A
+SUBJ094,Neutropenia,MILD,Y,Treatment A
+SUBJ095,Neutropenia,MILD,Y,Control
+SUBJ095,Nausea,MODERATE,Y,Control
+SUBJ095,Neutropenia,SEVERE,Y,Control
+SUBJ096,Fatigue,MODERATE,Y,Treatment A
+SUBJ096,Fatigue,MODERATE,Y,Treatment A
+SUBJ096,Fatigue,MILD,Y,Treatment A
+SUBJ097,Fatigue,MILD,Y,Treatment A
+SUBJ097,Fatigue,MILD,Y,Treatment A
+SUBJ097,Fatigue,MODERATE,Y,Treatment A
+SUBJ098,Nausea,MILD,Y,Treatment A
+SUBJ098,Neutropenia,MODERATE,Y,Treatment A
+SUBJ098,Diarrhea,SEVERE,Y,Treatment A
+SUBJ098,Fatigue,MILD,Y,Treatment A
+SUBJ099,Neutropenia,MODERATE,Y,Treatment A
+SUBJ100,Nausea,SEVERE,Y,Control
+SUBJ100,Diarrhea,SEVERE,Y,Control
+SUBJ100,Neutropenia,MILD,Y,Control
+SUBJ101,Fatigue,MILD,Y,Treatment A
+SUBJ101,Diarrhea,MODERATE,Y,Treatment A
+SUBJ101,Diarrhea,SEVERE,Y,Treatment A
+SUBJ101,Anemia,MILD,Y,Treatment A
+SUBJ101,Neutropenia,MODERATE,Y,Treatment A
+SUBJ102,Headache,MODERATE,Y,Control
+SUBJ102,Diarrhea,MILD,Y,Control
+SUBJ102,Neutropenia,MILD,Y,Control
+SUBJ102,Fatigue,MILD,Y,Control
+SUBJ103,Fatigue,SEVERE,Y,Control
+SUBJ103,Headache,SEVERE,N,Control
+SUBJ103,Headache,MILD,Y,Control
+SUBJ104,Neutropenia,MILD,N,Control
+SUBJ104,Nausea,SEVERE,N,Control
+SUBJ104,Diarrhea,MILD,Y,Control
+SUBJ105,Anemia,MILD,N,Control
+SUBJ105,Neutropenia,SEVERE,Y,Control
+SUBJ105,Neutropenia,SEVERE,Y,Control
+SUBJ106,Headache,MODERATE,Y,Treatment A
+SUBJ106,Anemia,MODERATE,N,Treatment A
+SUBJ106,Headache,MODERATE,Y,Treatment A
+SUBJ106,Headache,MILD,Y,Treatment A
+SUBJ107,Fatigue,MODERATE,N,Treatment A
+SUBJ107,Headache,MODERATE,Y,Treatment A
+SUBJ107,Fatigue,MILD,Y,Treatment A
+SUBJ107,Neutropenia,MODERATE,N,Treatment A
+SUBJ107,Nausea,SEVERE,Y,Treatment A
+SUBJ108,Headache,MODERATE,Y,Control
+SUBJ108,Anemia,MILD,Y,Control
+SUBJ108,Nausea,MILD,Y,Control
+SUBJ108,Anemia,MILD,Y,Control
+SUBJ108,Nausea,MILD,Y,Control
+SUBJ109,Fatigue,SEVERE,Y,Control
+SUBJ109,Fatigue,MODERATE,Y,Control
+SUBJ109,Nausea,MODERATE,Y,Control
+SUBJ110,Nausea,MODERATE,Y,Control
+SUBJ110,Fatigue,MODERATE,N,Control
+SUBJ110,Fatigue,MODERATE,Y,Control
+SUBJ110,Neutropenia,MILD,Y,Control
+SUBJ111,Anemia,MODERATE,Y,Treatment A
+SUBJ111,Anemia,MODERATE,Y,Treatment A
+SUBJ112,Diarrhea,MILD,N,Control
+SUBJ112,Anemia,MILD,Y,Control
+SUBJ112,Anemia,SEVERE,Y,Control
+SUBJ112,Diarrhea,MILD,Y,Control
+SUBJ113,Headache,MILD,Y,Control
+SUBJ113,Anemia,MILD,Y,Control
+SUBJ113,Headache,MILD,Y,Control
+SUBJ113,Nausea,MILD,Y,Control
+SUBJ113,Nausea,MILD,Y,Control
+SUBJ113,Diarrhea,SEVERE,Y,Control
+SUBJ113,Diarrhea,MILD,Y,Control
+SUBJ114,Anemia,SEVERE,Y,Treatment A
+SUBJ114,Nausea,MODERATE,N,Treatment A
+SUBJ114,Nausea,MILD,Y,Treatment A
+SUBJ114,Diarrhea,MODERATE,N,Treatment A
+SUBJ115,Neutropenia,MODERATE,Y,Control
+SUBJ116,Neutropenia,MILD,Y,Control
+SUBJ118,Nausea,MILD,Y,Control
+SUBJ118,Headache,MILD,Y,Control
+SUBJ118,Nausea,MODERATE,Y,Control
+SUBJ118,Fatigue,MODERATE,Y,Control
+SUBJ119,Nausea,SEVERE,N,Control
+SUBJ119,Headache,MILD,N,Control
+SUBJ120,Nausea,MODERATE,Y,Control
+SUBJ121,Fatigue,MILD,Y,Treatment A
+SUBJ121,Headache,MODERATE,Y,Treatment A
+SUBJ121,Anemia,MODERATE,Y,Treatment A
+SUBJ121,Fatigue,MODERATE,Y,Treatment A
+SUBJ121,Headache,MILD,Y,Treatment A
+SUBJ122,Headache,MODERATE,Y,Treatment A
+SUBJ122,Nausea,MILD,Y,Treatment A
+SUBJ122,Anemia,MILD,Y,Treatment A
+SUBJ122,Fatigue,MILD,Y,Treatment A
+SUBJ123,Fatigue,MILD,Y,Control
+SUBJ123,Fatigue,MODERATE,Y,Control
+SUBJ123,Headache,MILD,Y,Control
+SUBJ124,Neutropenia,SEVERE,Y,Treatment A
+SUBJ125,Neutropenia,SEVERE,N,Control
+SUBJ125,Anemia,MODERATE,N,Control
+SUBJ126,Diarrhea,SEVERE,Y,Control
+SUBJ126,Fatigue,MILD,Y,Control
+SUBJ126,Nausea,MILD,Y,Control
+SUBJ126,Neutropenia,MODERATE,Y,Control
+SUBJ127,Anemia,MODERATE,Y,Control
+SUBJ127,Anemia,SEVERE,Y,Control
+SUBJ127,Headache,MILD,N,Control
+SUBJ128,Fatigue,MODERATE,Y,Control
+SUBJ128,Nausea,MODERATE,N,Control
+SUBJ128,Fatigue,MILD,Y,Control
+SUBJ128,Fatigue,MODERATE,Y,Control
+SUBJ129,Nausea,MODERATE,Y,Control
+SUBJ129,Diarrhea,MILD,Y,Control
+SUBJ129,Neutropenia,MODERATE,Y,Control
+SUBJ130,Nausea,MODERATE,Y,Treatment A
+SUBJ130,Fatigue,MILD,Y,Treatment A
+SUBJ130,Diarrhea,MILD,Y,Treatment A
+SUBJ132,Anemia,MODERATE,Y,Treatment A
+SUBJ133,Fatigue,MODERATE,Y,Treatment A
+SUBJ133,Headache,MODERATE,Y,Treatment A
+SUBJ133,Fatigue,MODERATE,Y,Treatment A
+SUBJ133,Headache,MILD,Y,Treatment A
+SUBJ134,Nausea,MILD,Y,Treatment A
+SUBJ134,Neutropenia,MILD,Y,Treatment A
+SUBJ135,Diarrhea,MILD,Y,Control
+SUBJ135,Fatigue,MILD,Y,Control
+SUBJ135,Diarrhea,MODERATE,N,Control
+SUBJ136,Neutropenia,MODERATE,N,Treatment A
+SUBJ136,Diarrhea,MODERATE,Y,Treatment A
+SUBJ136,Neutropenia,SEVERE,N,Treatment A
+SUBJ137,Anemia,MILD,Y,Treatment A
+SUBJ137,Headache,MILD,Y,Treatment A
+SUBJ138,Neutropenia,MILD,N,Treatment A
+SUBJ138,Neutropenia,SEVERE,Y,Treatment A
+SUBJ139,Anemia,MILD,Y,Control
+SUBJ139,Anemia,MILD,Y,Control
+SUBJ140,Headache,MILD,Y,Treatment A
+SUBJ140,Neutropenia,MILD,Y,Treatment A
+SUBJ141,Diarrhea,MILD,Y,Treatment A
+SUBJ141,Anemia,MILD,Y,Treatment A
+SUBJ141,Diarrhea,MODERATE,N,Treatment A
+SUBJ142,Fatigue,MODERATE,Y,Control
+SUBJ143,Diarrhea,MILD,Y,Control
+SUBJ144,Headache,MODERATE,Y,Control
+SUBJ144,Nausea,MILD,Y,Control
+SUBJ144,Neutropenia,MODERATE,Y,Control
+SUBJ145,Headache,MODERATE,Y,Control
+SUBJ145,Fatigue,SEVERE,Y,Control
+SUBJ145,Anemia,MODERATE,Y,Control
+SUBJ146,Diarrhea,SEVERE,Y,Control
+SUBJ146,Anemia,MILD,Y,Control
+SUBJ146,Diarrhea,MODERATE,Y,Control
+SUBJ146,Nausea,MILD,Y,Control
+SUBJ146,Diarrhea,MODERATE,Y,Control
+SUBJ146,Fatigue,SEVERE,Y,Control
+SUBJ147,Neutropenia,MILD,N,Control
+SUBJ147,Headache,MILD,Y,Control
+SUBJ147,Nausea,SEVERE,Y,Control
+SUBJ147,Anemia,MODERATE,Y,Control
+SUBJ148,Headache,SEVERE,Y,Control
+SUBJ148,Anemia,SEVERE,N,Control
+SUBJ148,Anemia,MILD,N,Control
+SUBJ148,Headache,MODERATE,Y,Control
+SUBJ148,Diarrhea,MILD,Y,Control
+SUBJ148,Anemia,MODERATE,Y,Control
+SUBJ149,Fatigue,MODERATE,Y,Treatment A
+SUBJ149,Diarrhea,MODERATE,Y,Treatment A
+SUBJ150,Nausea,MILD,N,Control
+SUBJ150,Diarrhea,MILD,Y,Control
+SUBJ150,Diarrhea,SEVERE,Y,Control
+SUBJ150,Neutropenia,MODERATE,Y,Control
+SUBJ151,Anemia,SEVERE,N,Control
+SUBJ151,Neutropenia,MILD,Y,Control
+SUBJ152,Neutropenia,MILD,Y,Treatment A
+SUBJ153,Nausea,MODERATE,Y,Control
+SUBJ153,Diarrhea,SEVERE,Y,Control
+SUBJ153,Headache,MILD,Y,Control
+SUBJ153,Anemia,MILD,Y,Control
+SUBJ154,Anemia,MILD,Y,Control
+SUBJ154,Nausea,MODERATE,Y,Control
+SUBJ155,Fatigue,MODERATE,Y,Treatment A
+SUBJ155,Nausea,MILD,Y,Treatment A
+SUBJ156,Fatigue,MODERATE,Y,Treatment A
+SUBJ156,Anemia,MILD,Y,Treatment A
+SUBJ156,Diarrhea,SEVERE,Y,Treatment A
+SUBJ156,Headache,MILD,Y,Treatment A
+SUBJ157,Nausea,MILD,Y,Treatment A
+SUBJ157,Anemia,MILD,Y,Treatment A
+SUBJ157,Anemia,MODERATE,Y,Treatment A
+SUBJ158,Fatigue,MILD,N,Treatment A
+SUBJ158,Headache,MODERATE,Y,Treatment A
+SUBJ158,Diarrhea,MILD,Y,Treatment A
+SUBJ160,Neutropenia,MILD,Y,Control
+SUBJ161,Nausea,MILD,Y,Treatment A
+SUBJ162,Diarrhea,MILD,N,Treatment A
+SUBJ163,Neutropenia,MODERATE,N,Control
+SUBJ164,Headache,MILD,N,Treatment A
+SUBJ164,Fatigue,MILD,Y,Treatment A
+SUBJ164,Headache,MODERATE,Y,Treatment A
+SUBJ164,Fatigue,MODERATE,Y,Treatment A
+SUBJ164,Anemia,MILD,Y,Treatment A
+SUBJ164,Diarrhea,SEVERE,N,Treatment A
+SUBJ165,Nausea,MODERATE,Y,Control
+SUBJ165,Headache,MILD,Y,Control
+SUBJ166,Fatigue,MILD,Y,Treatment A
+SUBJ167,Diarrhea,MILD,N,Control
+SUBJ167,Diarrhea,MILD,Y,Control
+SUBJ167,Neutropenia,MODERATE,Y,Control
+SUBJ168,Neutropenia,MODERATE,Y,Treatment A
+SUBJ168,Fatigue,MODERATE,N,Treatment A
+SUBJ169,Neutropenia,MILD,Y,Control
+SUBJ169,Headache,SEVERE,Y,Control
+SUBJ169,Neutropenia,MODERATE,Y,Control
+SUBJ170,Anemia,MODERATE,Y,Control
+SUBJ171,Headache,MODERATE,Y,Treatment A
+SUBJ171,Neutropenia,SEVERE,Y,Treatment A
+SUBJ172,Diarrhea,MODERATE,Y,Treatment A
+SUBJ172,Diarrhea,MILD,Y,Treatment A
+SUBJ172,Neutropenia,MILD,Y,Treatment A
+SUBJ172,Fatigue,MILD,Y,Treatment A
+SUBJ173,Diarrhea,MILD,N,Treatment A
+SUBJ173,Headache,MODERATE,Y,Treatment A
+SUBJ173,Diarrhea,MILD,Y,Treatment A
+SUBJ173,Nausea,MODERATE,Y,Treatment A
+SUBJ173,Nausea,MODERATE,N,Treatment A
+SUBJ173,Fatigue,MILD,N,Treatment A
+SUBJ173,Neutropenia,MILD,Y,Treatment A
+SUBJ173,Anemia,MILD,Y,Treatment A
+SUBJ174,Anemia,MILD,Y,Control
+SUBJ175,Neutropenia,MILD,Y,Treatment A
+SUBJ175,Diarrhea,MILD,Y,Treatment A
+SUBJ175,Nausea,MILD,N,Treatment A
+SUBJ175,Fatigue,MODERATE,Y,Treatment A
+SUBJ176,Diarrhea,MILD,Y,Treatment A
+SUBJ176,Nausea,MODERATE,Y,Treatment A
+SUBJ176,Nausea,MILD,Y,Treatment A
+SUBJ177,Diarrhea,MODERATE,Y,Control
+SUBJ177,Headache,MILD,Y,Control
+SUBJ177,Nausea,MILD,Y,Control
+SUBJ177,Anemia,MILD,Y,Control
+SUBJ178,Diarrhea,MILD,N,Treatment A
+SUBJ178,Diarrhea,MODERATE,Y,Treatment A
+SUBJ179,Fatigue,SEVERE,Y,Treatment A
+SUBJ179,Neutropenia,MILD,Y,Treatment A
+SUBJ179,Nausea,MILD,Y,Treatment A
+SUBJ179,Fatigue,SEVERE,Y,Treatment A
+SUBJ180,Fatigue,SEVERE,Y,Treatment A
+SUBJ180,Fatigue,MILD,N,Treatment A
+SUBJ180,Anemia,MILD,Y,Treatment A
+SUBJ180,Fatigue,MILD,Y,Treatment A
+SUBJ181,Fatigue,MODERATE,Y,Treatment A
+SUBJ181,Nausea,MODERATE,Y,Treatment A
+SUBJ181,Anemia,MODERATE,Y,Treatment A
+SUBJ182,Headache,MODERATE,Y,Control
+SUBJ182,Fatigue,SEVERE,Y,Control
+SUBJ183,Neutropenia,SEVERE,Y,Treatment A
+SUBJ183,Headache,MILD,Y,Treatment A
+SUBJ183,Diarrhea,MODERATE,N,Treatment A
+SUBJ183,Nausea,MODERATE,Y,Treatment A
+SUBJ184,Nausea,MILD,Y,Control
+SUBJ184,Headache,MILD,Y,Control
+SUBJ185,Fatigue,MODERATE,Y,Treatment A
+SUBJ186,Anemia,MILD,Y,Control
+SUBJ186,Fatigue,MILD,Y,Control
+SUBJ186,Diarrhea,SEVERE,Y,Control
+SUBJ186,Anemia,SEVERE,Y,Control
+SUBJ187,Headache,MILD,Y,Control
+SUBJ187,Neutropenia,MODERATE,Y,Control
+SUBJ187,Anemia,SEVERE,Y,Control
+SUBJ188,Nausea,MILD,Y,Treatment A
+SUBJ189,Diarrhea,MILD,N,Treatment A
+SUBJ189,Headache,SEVERE,Y,Treatment A
+SUBJ189,Headache,MILD,Y,Treatment A
+SUBJ190,Nausea,MILD,Y,Treatment A
+SUBJ190,Fatigue,SEVERE,N,Treatment A
+SUBJ190,Diarrhea,MILD,Y,Treatment A
+SUBJ191,Neutropenia,MILD,Y,Control
+SUBJ191,Anemia,MODERATE,N,Control
+SUBJ191,Fatigue,MODERATE,Y,Control
+SUBJ192,Fatigue,MODERATE,N,Control
+SUBJ192,Diarrhea,MILD,Y,Control
+SUBJ193,Diarrhea,MODERATE,Y,Treatment A
+SUBJ193,Nausea,SEVERE,Y,Treatment A
+SUBJ193,Neutropenia,MODERATE,Y,Treatment A
+SUBJ194,Nausea,MILD,Y,Control
+SUBJ194,Neutropenia,MODERATE,N,Control
+SUBJ195,Nausea,MODERATE,Y,Control
+SUBJ195,Nausea,SEVERE,Y,Control
+SUBJ196,Diarrhea,MILD,Y,Treatment A
+SUBJ196,Nausea,MODERATE,Y,Treatment A
+SUBJ196,Diarrhea,MODERATE,Y,Treatment A
+SUBJ196,Diarrhea,MODERATE,Y,Treatment A
+SUBJ196,Diarrhea,MILD,Y,Treatment A
+SUBJ197,Fatigue,MILD,N,Treatment A
+SUBJ197,Anemia,MODERATE,Y,Treatment A
+SUBJ197,Headache,MILD,Y,Treatment A
+SUBJ198,Anemia,MODERATE,Y,Treatment A
+SUBJ198,Fatigue,SEVERE,Y,Treatment A
+SUBJ198,Headache,MILD,Y,Treatment A
+SUBJ198,Diarrhea,MILD,Y,Treatment A
+SUBJ200,Headache,MILD,Y,Treatment A
+SUBJ200,Anemia,MILD,Y,Treatment A
+SUBJ200,Headache,SEVERE,N,Treatment A
+SUBJ200,Anemia,MILD,N,Treatment A
+SUBJ200,Anemia,MILD,Y,Treatment A
